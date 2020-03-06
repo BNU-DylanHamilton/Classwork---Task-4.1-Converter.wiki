@@ -11,3 +11,8 @@
 ![BMI 4 4 2](https://user-images.githubusercontent.com/60743070/76044022-017a3f80-5f51-11ea-8046-30863b1c0ec9.PNG)
 
 ## Software Testing
+| Test                 | Data               | Expected     | Actual      | Comment            |
+|----------------------|--------------------|--------------|-------------|--------------------|
+| Metric Measurement   | 120kg, 2m          | 30.0         | 30          | Did not include .0 |
+| Imperial Measurement | 70lb, 40"          | 30.75625     | 30.75625    | Works as expected  |
+| BMI Display          | Measurements above | Output obese | As expected | Works as expected  |
