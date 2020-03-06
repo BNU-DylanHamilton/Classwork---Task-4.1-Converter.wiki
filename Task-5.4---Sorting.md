@@ -11,3 +11,7 @@
 ![Sorting 5 4 2](https://user-images.githubusercontent.com/60743070/76044980-d3e2c580-5f53-11ea-88ff-fdd4e0370a75.PNG)
 
 ## Software Testing
+| Test                          | Data        | Expected    | Actual      | Comment           |
+|-------------------------------|-------------|-------------|-------------|-------------------|
+| Number Sorting                | 3,5,4,2,6,1 | 1,2,3,4,5,6 | 1,2,3,4,5,6 | Works as expected |
+| Number Sorting (same numbers) | 2,4,2,3,1,5 | 1,2,2,3,4,5 | 1,2,2,3,4,5 | Works as expected |
