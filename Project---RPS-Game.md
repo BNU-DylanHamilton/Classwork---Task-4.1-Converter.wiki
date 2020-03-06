@@ -4,7 +4,7 @@
 
 
 ## Class Diagram
-
+![RPS class diagram](https://user-images.githubusercontent.com/60743070/76063831-5e411e80-5f80-11ea-8355-f4add7e26264.PNG)
 
 ## Program Implementation
 ### Outcome - Draw
