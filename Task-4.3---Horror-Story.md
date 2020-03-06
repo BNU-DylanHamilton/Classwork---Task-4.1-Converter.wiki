@@ -4,6 +4,7 @@
 ![horror story UC](https://user-images.githubusercontent.com/60743070/76048299-46a46e80-5f5d-11ea-9ba6-3aa9ff8b6ea7.PNG)
 
 ## Class Diagram
+![horror story class diagram](https://user-images.githubusercontent.com/60743070/76061296-1e2b6d00-5f7b-11ea-860a-bd0e91c1fd93.PNG)
 
 
 ## Program Implementation
