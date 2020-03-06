@@ -3,7 +3,7 @@
 ## Use Case
 
 
-## Software Design
+## Class Diagram
 
 
 ## Program Implementation
