@@ -27,3 +27,12 @@
 
 
 ## Software Testing
+| Test               | Data                    | Expected     | Actual       | Comment           |
+|--------------------|-------------------------|--------------|--------------|-------------------|
+| Player Win (R-S)   | Player - R Computer - S | Player win   | Player win   | Works as expected |
+| Player Win (S-P)   | Player - S Computer - P | Player win   | Player win   | Works as expected |
+| Player Win (P-R)   | Player - P Computer - R | Player win   | Player win   | Works as expected |
+| Computer Win (R-S) | Player - S Computer - R | Computer win | Computer win | Works as expected |
+| Computer Win (S-P) | Player - P Computer - S | Computer win | Computer win | Works as expected |
+| Computer Win (P-R) | Player - P Computer - R | Computer win | Computer win | Works as expected |
+| Draw               | Player - R Computer - R | Draw         | Draw         | Works as expected |
