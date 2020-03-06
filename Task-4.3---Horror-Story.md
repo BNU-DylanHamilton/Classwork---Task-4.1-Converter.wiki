@@ -11,9 +11,10 @@
 ![horror story 4 3](https://user-images.githubusercontent.com/60743070/76042102-bd387080-5f4b-11ea-81c9-9f4ce6608ed6.PNG)
 
 ## Software Testing
-Test	Data	Expected	Actual	Comment
-Write Chapter 1	None	Output Chapter 1	As expected	Works as expected
-Write Chapter 2	None	Output Chapter 2	As expected	Works as expected
-Set Gender	Female	Use Female pronouns	As expected	Works as expected
-Get Attributes	Hit, Head	Added to story	As expected	Works as expected
-Use Default Values	n	Story uses default values	As expected	Works as expected
+| Test               | Data      | Expected                  | Actual      | Comment           |
+|--------------------|-----------|---------------------------|-------------|-------------------|
+| Write Chapter 1    | None      | Output Chapter 1          | As expected | Works as expected |
+| Write Chapter 2    | None      | Output Chapter 2          | As expected | Works as expected |
+| Set Gender         | Female    | Use Female pronouns       | As expected | Works as expected |
+| Get Attributes     | Hit, Head | Added to story            | As expected | Works as expected |
+| Use Default Values | n         | Story uses default values | As expected | Works as expected |
