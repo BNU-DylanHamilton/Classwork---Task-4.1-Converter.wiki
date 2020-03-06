@@ -1,7 +1,7 @@
 # Task 4.4 - Body Mass Index
 
 ## Use Case
-
+![BMI UC](https://user-images.githubusercontent.com/60743070/76059872-d820da00-5f77-11ea-858f-dae3acb74e61.PNG)
 
 ## Class Diagram
 
