@@ -1,6 +1,7 @@
 # Task 5.4 - Sorting
 
 ## Use Case
+![Sorting UC](https://user-images.githubusercontent.com/60743070/76064228-27b7d380-5f81-11ea-9d49-432b5b2ee4a6.PNG)
 
 
 ## Class Diagram
