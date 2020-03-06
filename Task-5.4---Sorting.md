@@ -4,7 +4,7 @@
 
 
 ## Class Diagram
-
+![Sorting 5 4 Class diagram](https://user-images.githubusercontent.com/60743070/76062177-15d43180-5f7d-11ea-8b2f-cfce9165dd6d.PNG)
 
 ## Program Implementation
 ![Sorting 5 4](https://user-images.githubusercontent.com/60743070/76044959-be6d9b80-5f53-11ea-9785-464fc7a410dc.PNG)
